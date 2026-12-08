@@ -1,0 +1,62 @@
+Dylex in OSD Font Lab
+
+License source
+https://github.com/dylex/fonts
+https://github.com/Tecate/bitmap-fonts/blob/5c101c91bf2ed0039aad02f9bf76ddb2018b1f21/archives/fonts-dylex-master.zip
+
+Reviewed BDF collection
+https://github.com/ecklf/embedded-bitmap-fonts/tree/28dd117914b64345abfbe7dff7ce96150bfed593/fonts/bitmap/dylex
+
+OSD Font Lab extracted the supported Latin glyphs, removed blank padding,
+and repositioned the original pixels in 12 x 18 OSD cells.
+
+Monospace terminal fonts for text and coding.
+
+Based on the freedesktop X11 fixed family of fonts (font-misc-misc) with some
+influences taken from Proggy fonts (http://www.proggyfonts.com).
+
+Design goals:
+- Readable, general purpose, usable for code, text, and command-line.
+- Three sizes: 6x10 (small), 7x13 (medium), 10x20 (huge).
+- Include as many unicode points as available (up to FFFF).
+- Coplete bold * italic variants.
+
+The variants only include code points that differ from the base, so it's best
+to use these with a terminal that can fall back to the plain version.  I use
+them with xtmux which will behave correctly using:
+> set xtmux-font "-dylex-terminal-medium-r-*-*-13-*-*-*-*-*-*-*"
+
+Also included is a square 14x14 font designed for crawl and other rogue-likes.
+
+Fonts: CC0 public domain
+Code: BSD
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Derived from the public-domain X11 misc-fixed fonts.
+https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html
+
+Proggy font notice (https://github.com/bluescan/proggyfonts/blob/master/LICENSE)
+
+MIT License
+
+Copyright (c) 2004, 2005 Tristan Grimmer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,5 +1,5 @@
 // js/modules/hud-render.js
-import { fitHudCanvas, HUD_COLUMNS, HUD_ROWS } from './hud-layout.js?v=20261031-hud-zoom';
+import { fitHudCanvas, HUD_COLUMNS, HUD_ROWS } from './hud-layout.js?v=20261207-device-pixels';
 export const HUD_BACKGROUND_SHADE = 'rgba(0,0,0,0.15)';
 export const HUD_LAYOUT_DEFAULTS = Object.freeze({
   // User-defined default HUD layout.
@@ -255,7 +255,7 @@ export function createHudRenderer({
     const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
     const rowToGrid = (row) => safeTopRows + clamp(Math.round(row), 0, safeRows - 1);
 
-    const renderScale = frame.scale;
+    const renderScale = frame.rasterScale;
     const cellW = frame.cellWidth;
     const cellH = frame.cellHeight;
     const hudW = frame.width;

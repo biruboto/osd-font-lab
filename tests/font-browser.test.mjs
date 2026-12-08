@@ -31,7 +31,7 @@ test('font browser keeps a bounded window while every catalog position remains r
 });
 
 test('compact previews cover every library font and both case samples', () => {
-  for (const library of ['arcade-font-engine', 'atari', 'bbc', 'cpc', 'dg', 'hoard', 'oldschool-pc', 'zx']) {
+  for (const library of ['arcade-font-engine', 'atari', 'bbc', 'cpc', 'dg', 'embedded-bitmap-fonts', 'hoard', 'oldschool-pc', 'opengameart-cc0', 'zx']) {
     const read = path => JSON.parse(readFileSync(new URL(`../fonts/${path}`, import.meta.url), 'utf8').replace(/^\uFEFF/, ''));
     const manifest = read(`manifest-${library}.json`);
     const catalog = read(`previews/${library}.json`);
@@ -49,5 +49,27 @@ test('compact previews cover every library font and both case samples', () => {
         }
       }
     }
+  }
+});
+
+test('OpenGameArt outline recovery retains distinct glyph bodies and leaves a stroke margin', () => {
+  const directory = new URL('../fonts/data/opengameart-cc0/', import.meta.url);
+  const read = file => JSON.parse(readFileSync(new URL(file, directory), 'utf8'));
+  const regular = read('nanosquare.json');
+  const outlined = read('nanosquareo.json');
+  const at = 'U+0040';
+  assert.equal(outlined._source.outlineRemoved, true);
+  assert.deepEqual(outlined.glyphs['U+0041'].rows, [7, 5, 7, 5]);
+  assert.deepEqual(outlined.glyphs['U+0025'].rows, [9, 2, 4, 9]);
+  assert.deepEqual(outlined.glyphs[at].rows, [15, 11, 8, 15]);
+  assert.notDeepEqual(outlined.glyphs[at], regular.glyphs[at]);
+
+  const thick = read('thickpixels.json');
+  assert.equal(thick._source.outlineRemoved, true);
+  assert.equal(thick._source.shadowRemoved, true);
+  assert.equal(Object.keys(thick.glyphs).length, 89);
+  for (const key of ['U+0023', 'U+0025']) assert.equal(thick.glyphs[key].size[0], 10);
+  for (const [key, { offset: [x, y], size: [width, height] }] of Object.entries(thick.glyphs)) {
+    assert.ok(x >= 1 && x + width <= 11 && y >= 1 && y + height <= 17, key);
   }
 });

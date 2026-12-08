@@ -7,6 +7,10 @@
 ```
 OSD Font Lab is a web application designed to help you create custom fonts for analog FPV OSDs (Betaflight).
 
+The **Embedded Bitmap Fonts** library includes 64 Latin overlays with downloadable font notices. [Source and license review](docs/embedded-bitmap-fonts.md)
+
+The **OpenGameArt CC0** library includes 48 pixel-font overlays with downloadable source credits. [Source and fit review](docs/opengameart-cc0.md)
+
 10.31.2026 OSD FONT LAB LIVES!
 + Layout overhaul for desktop, tablet and phone, with clearer controls and collapsible tools.
 + Glyph sheet now flows to fit your screen while keeping crisp integer scaling. PNG exports stay in the standard 16×16 format.

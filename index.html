@@ -16,7 +16,7 @@
   <title>OSD Font Lab</title>
   <link rel="icon" href="./favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="css/app.css?v=20261101-default-loading">
+  <link rel="stylesheet" href="css/app.css?v=20261207-font-notices">
 </head>
 
 <body>
@@ -330,7 +330,10 @@
                 <div class="font-browser-current-copy">
                   <span class="font-browser-eyebrow">Replacement font</span>
                   <strong id="fontCurrentName">Original lettering</strong>
-                  <span id="fontCurrentLibrary">Choose a replacement below</span>
+                  <div class="font-browser-current-meta">
+                    <span id="fontCurrentLibrary">Choose a replacement below</span>
+                    <a id="fontCurrentLicense" download hidden>Download font notice</a>
+                  </div>
                 </div>
                 <button id="clearOverlayBtn" type="button" class="font-browser-clear" aria-label="Clear replacement font" title="Clear the replacement font" disabled>Clear</button>
               </div>
@@ -445,6 +448,6 @@
 </div>
 
 
-  <script type="module" src="js/app.js?v=20261102-hud-background"></script>
+  <script type="module" src="js/app.js?v=20261207-device-pixels"></script>
 </body>
 </html>

@@ -1,12 +1,12 @@
 // js/modules/workspace-render.js
-import { calculateSheetLayout, sheetPointToIndex } from "./sheet-layout.js";
+import { calculateSheetLayout, sheetPointToIndex } from "./sheet-layout.js?v=20261207-device-pixels";
+import { maxFittingZoom, rasterScaleForZoom, sizePixelCanvas } from "./pixel-canvas.js";
 
 export function createWorkspaceRenderer({
   getSheetZoom = () => "auto",
   getInspectorZoom = () => "auto",
   cssVar,
   pxColorViewer,
-  fitCanvasToCSS,
   getAccentColor = () => "#ffffff",
 }) {
   const sheetLayouts = new WeakMap();
@@ -21,19 +21,16 @@ export function createWorkspaceRenderer({
     const availableHeight = Math.max(280, Math.floor(viewportHeight - top - 24));
     const maxHeight = `${availableHeight}px`;
     if (wrapper.style.maxHeight !== maxHeight) wrapper.style.maxHeight = maxHeight;
+    const pixelRatio = window.devicePixelRatio || 1;
     const layout = calculateSheetLayout({ availableWidth: wrapper.clientWidth, availableHeight,
-      glyphWidth: width, glyphHeight: height, glyphCount, zoom: getSheetZoom() });
-    if (canvas.width !== layout.width) canvas.width = layout.width;
-    if (canvas.height !== layout.height) canvas.height = layout.height;
-    // One bitmap pixel per CSS pixel; never stretch the sheet to fit its pane.
-    canvas.style.width = `${layout.width}px`;
-    canvas.style.height = `${layout.height}px`;
+      glyphWidth: width, glyphHeight: height, glyphCount, zoom: getSheetZoom(), pixelRatio });
+    sizePixelCanvas(canvas, layout.width, layout.height, pixelRatio);
     canvas.dataset.columns = String(layout.columns);
     canvas.dataset.rows = String(layout.rows);
     canvas.dataset.scale = String(layout.scale);
     // Match the visible sheet edges, including centered spare space and gutter.
     const panel = canvas.closest(".panel-result");
-    const leftInset = Math.max(0, (wrapper.clientWidth - layout.width) / 2);
+    const leftInset = Math.max(0, (wrapper.clientWidth - layout.width / pixelRatio) / 2);
     const insets = { "--sheet-left-inset": leftInset,
       "--sheet-right-inset": wrapper.offsetWidth - wrapper.clientWidth + leftInset };
     for (const [property, pixels] of Object.entries(insets)) {
@@ -91,7 +88,7 @@ export function createWorkspaceRenderer({
     const { glyphs, width, height } = font;
     const layout = sizeSheetCanvas(canvas, width, height, glyphs.length);
     if (!layout) return;
-    const { scale, columns: cols } = layout;
+    const { rasterScale: scale, columns: cols } = layout;
 
     const matte = cssVar("--osd-matte", "#1f232b");
     ctx.fillStyle = matte;
@@ -140,24 +137,24 @@ export function createWorkspaceRenderer({
     }
   }
 
-  function drawZoomPixelGrid(ctx, cellW, cellH, zoomScale, ox, oy) {
+  function drawZoomPixelGrid(ctx, cellW, cellH, zoomScale) {
     ctx.save();
     ctx.strokeStyle = "rgba(255,255,255,0.12)";
     ctx.lineWidth = 1;
 
     for (let x = 0; x <= cellW; x++) {
-      const xx = ox + x * zoomScale + 0.5;
+      const xx = x * zoomScale + 0.5;
       ctx.beginPath();
-      ctx.moveTo(xx, oy);
-      ctx.lineTo(xx, oy + cellH * zoomScale);
+      ctx.moveTo(xx, 0);
+      ctx.lineTo(xx, cellH * zoomScale);
       ctx.stroke();
     }
 
     for (let y = 0; y <= cellH; y++) {
-      const yy = oy + y * zoomScale + 0.5;
+      const yy = y * zoomScale + 0.5;
       ctx.beginPath();
-      ctx.moveTo(ox, yy);
-      ctx.lineTo(ox + cellW * zoomScale, yy);
+      ctx.moveTo(0, yy);
+      ctx.lineTo(cellW * zoomScale, yy);
       ctx.stroke();
     }
 
@@ -180,20 +177,21 @@ export function createWorkspaceRenderer({
     const overhead = bounds.height - canvas.getBoundingClientRect().height;
     const viewportHeight = window.visualViewport?.height || window.innerHeight;
     const availableHeight = viewportHeight - (bounds.top + window.scrollY) - overhead - 24;
-    const maxScale = Math.max(4, Math.min(20, Math.floor(targetW / font.width), Math.floor(availableHeight / font.height)));
+    const pixelRatio = window.devicePixelRatio || 1;
+    const availableScale = Math.min(targetW / font.width, availableHeight / font.height);
+    const maxScale = maxFittingZoom(4, 20, availableScale, pixelRatio);
     // Manual zoom must respect the same width and height budget as Auto.
     const cssScale = requested === "auto" ? maxScale : Math.max(4, Math.min(maxScale, Math.floor(Number(requested)) || 4));
-    const width = `${cssScale * font.width}px`, height = `${cssScale * font.height}px`;
-    if (canvas.style.width !== width) canvas.style.width = width;
-    if (canvas.style.height !== height) canvas.style.height = height;
+    const rasterScale = rasterScaleForZoom(cssScale, pixelRatio);
+    sizePixelCanvas(canvas, font.width * rasterScale, font.height * rasterScale, pixelRatio);
     canvas.dataset.scale = String(cssScale);
     canvas.dataset.maxScale = String(maxScale);
+    return rasterScale;
   }
 
   function renderZoom(ctx, canvas, font, index, { showGrids } = {}) {
-    if (!canvas.getClientRects().length) return;
-    snapZoomCanvasToIntegerScale(canvas, font);
-    fitCanvasToCSS(canvas, ctx);
+    const zoomScale = snapZoomCanvasToIntegerScale(canvas, font);
+    if (!zoomScale) return;
 
     const { glyphs, width, height } = font;
     const glyph = glyphs[index];
@@ -202,19 +200,15 @@ export function createWorkspaceRenderer({
     ctx.fillStyle = matte;
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    const zoomScale = Math.max(1, Math.floor(Math.min(canvas.width / width, canvas.height / height)));
-    const ox = Math.floor((canvas.width - width * zoomScale) / 2);
-    const oy = Math.floor((canvas.height - height * zoomScale) / 2);
-
     for (let y = 0; y < height; y++) {
       for (let x = 0; x < width; x++) {
         const v = glyph[y * width + x];
         ctx.fillStyle = pxColorViewer(v);
-        ctx.fillRect(ox + x * zoomScale, oy + y * zoomScale, zoomScale, zoomScale);
+        ctx.fillRect(x * zoomScale, y * zoomScale, zoomScale, zoomScale);
       }
     }
 
-    if (showGrids) drawZoomPixelGrid(ctx, width, height, zoomScale, ox, oy);
+    if (showGrids) drawZoomPixelGrid(ctx, width, height, zoomScale);
   }
 
   function gridClickToIndex(e, canvas) {

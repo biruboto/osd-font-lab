@@ -1,7 +1,7 @@
 // js/app.js
 import { decodeMCM, encodeMCM, encodeFontBytes } from "./mcm.js";
 import { buildFontPicker } from "./modules/picker.js";
-import { createFontBrowser } from "./modules/font-browser.js";
+import { createFontBrowser } from "./modules/font-browser.js?v=20261207-font-notices";
 import { currentThemeId, initThemeControls } from "./modules/theme.js?v=20261031-burn-default";
 import {
   applyStroke4,
@@ -15,7 +15,6 @@ import {
   cssVar,
   downloadBlob,
   escapeHtml,
-  fitCanvasToCSS,
 } from "./modules/dom-utils.js";
 import {
   createSelectionState,
@@ -28,9 +27,9 @@ import {
   registerCustomSwapSources,
 } from "./modules/swap-registry.js";
 import { initDpadControls } from "./modules/dpad.js?v=20261031-nudge-target";
-import { createWorkspaceRenderer } from "./modules/workspace-render.js?v=20261031-inspector-fit";
-import { cloneHudLayoutDefaults, createHudRenderer, HUD_BACKGROUND_SHADE } from "./modules/hud-render.js?v=20261102-hud-background";
-import { fitHudCanvas } from "./modules/hud-layout.js?v=20261031-hud-zoom";
+import { createWorkspaceRenderer } from "./modules/workspace-render.js?v=20261207-device-pixels";
+import { cloneHudLayoutDefaults, createHudRenderer, HUD_BACKGROUND_SHADE } from "./modules/hud-render.js?v=20261207-device-pixels";
+import { fitHudCanvas } from "./modules/hud-layout.js?v=20261207-device-pixels";
 import { parseYaffToOverlay } from "./modules/yaff.js";
 import { loadTtfSource } from "./modules/ttf-overlay.js";
 import { FCConnection } from "./modules/serial.js";
@@ -285,6 +284,20 @@ const OVERLAY_LIBRARIES = [
     label: "Hoard of Bitfonts",
     manifestPath: "fonts/manifest-hoard.json",
     dataDir: "fonts/data/hoard",
+  },
+  {
+    id: "embedded-bitmap-fonts",
+    label: "Embedded Bitmap Fonts",
+    manifestPath: "fonts/manifest-embedded-bitmap-fonts.json",
+    dataDir: "fonts/data/embedded-bitmap-fonts",
+    licenseDir: "fonts/data/embedded-bitmap-fonts/licenses",
+  },
+  {
+    id: "opengameart-cc0",
+    label: "OpenGameArt CC0",
+    manifestPath: "fonts/manifest-opengameart-cc0.json",
+    dataDir: "fonts/data/opengameart-cc0",
+    licenseDir: "fonts/data/opengameart-cc0/licenses",
   },
 ];
 const overlayManifestCache = new Map(); // library id -> manifest list
@@ -1085,7 +1098,6 @@ const workspaceRenderer = createWorkspaceRenderer({
   getInspectorZoom: () => inspectorZoomControl.value,
   cssVar,
   pxColorViewer,
-  fitCanvasToCSS,
   getAccentColor: () => getComputedStyle(document.documentElement).getPropertyValue("--accent-0"),
 });
 
@@ -2876,7 +2888,7 @@ function renderHudBootMock(ctx, canvas, font, { videoFormat = "PAL", showBackgro
   const rowToGrid = (row) => Math.max(0, Math.min(safeRows - 1, Math.round(row)));
   const glyphW = Math.max(1, font?.width || 12);
   const glyphH = Math.max(1, font?.height || 18);
-  const scale = frame.scale;
+  const scale = frame.rasterScale;
   const cellW = glyphW * scale;
   const cellH = glyphH * scale;
   const hudW = HUD_COLS * cellW;
@@ -3074,21 +3086,10 @@ function zoomEventToPixel(e, canvas, font) {
   if (!canvas || !font) return null;
   const rect = canvas.getBoundingClientRect();
   if (!rect.width || !rect.height) return null;
-  const sx = canvas.width / rect.width;
-  const sy = canvas.height / rect.height;
-  const x = (e.clientX - rect.left) * sx;
-  const y = (e.clientY - rect.top) * sy;
-
-  const zoomScale = Math.max(1, Math.floor(Math.min(canvas.width / font.width, canvas.height / font.height)));
-  const ox = Math.floor((canvas.width - font.width * zoomScale) / 2);
-  const oy = Math.floor((canvas.height - font.height * zoomScale) / 2);
-  if (x < ox || y < oy) return null;
-  if (x >= ox + font.width * zoomScale || y >= oy + font.height * zoomScale) return null;
-
-  const px = Math.floor((x - ox) / zoomScale);
-  const py = Math.floor((y - oy) / zoomScale);
-  if (px < 0 || py < 0 || px >= font.width || py >= font.height) return null;
-  return { x: px, y: py };
+  const x = Math.floor((e.clientX - rect.left) * font.width / rect.width);
+  const y = Math.floor((e.clientY - rect.top) * font.height / rect.height);
+  if (x < 0 || y < 0 || x >= font.width || y >= font.height) return null;
+  return { x, y };
 }
 
 function applyEditorPixel(e) {
@@ -4081,6 +4082,13 @@ function initEvents() {
 
   window.addEventListener("resize", scheduleRerender);
   window.visualViewport?.addEventListener("resize", scheduleRerender);
+  function watchDevicePixelRatio() {
+    window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`).addEventListener("change", () => {
+      watchDevicePixelRatio();
+      scheduleRerender();
+    }, { once: true });
+  }
+  watchDevicePixelRatio();
   const workspaceResize = new ResizeObserver(scheduleRerender);
   for (const wrapper of document.querySelectorAll(".sheet-wrap, .hud-wrap, .zoom-wrap")) {
     workspaceResize.observe(wrapper);

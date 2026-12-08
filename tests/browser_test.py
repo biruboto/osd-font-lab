@@ -1042,7 +1042,7 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
             self.assertLessEqual(await self.page.locator('.font-browser-row').count(), 9)
             positions = await self.page.locator('.font-browser-row').evaluate_all("rows=>rows.map(row=>Number(row.getAttribute('aria-posinset')))")
             self.assertEqual(positions, sorted(positions), 'screen-reader order must match the visible rows')
-        libraries = ['arcade-font-engine','atari','bbc','cpc','dg','hoard','oldschool-pc','zx']
+        libraries = ['arcade-font-engine','atari','bbc','cpc','dg','embedded-bitmap-fonts','hoard','oldschool-pc','opengameart-cc0','zx']
         self.assertEqual([url for url in requests if any(f'/fonts/data/{lib}/' in url for lib in libraries)], [])
         self.assertEqual(len([url for url in requests if url.endswith('/fonts/previews/dg.json')]), 1)
         for lib in libraries:
@@ -1066,6 +1066,27 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
             expected_bottom = 13 if prefix.startswith('Oberon9m.') else 12
             self.assertEqual(max(i//12 for i,v in enumerate(letters[ord('G')]) if v == 2), expected_bottom)
             await self.page.locator('#caseUpperBtn').click()
+
+    async def test_embedded_bitmap_font_applies_and_downloads_its_notice(self):
+        original = await self.font()
+        notice = self.page.locator('#fontCurrentLicense')
+        await self.page.select_option('#fontLibraryFilter', 'embedded-bitmap-fonts')
+        await self.page.locator('#fontSearch').fill('spleen 5×8')
+        row = self.page.locator('[data-font-id="embedded-bitmap-fonts::spleen-spleen-5x8.json"]')
+        await row.locator('img[src]').wait_for()
+        self.assertFalse(await notice.is_visible())
+        await row.click()
+        await notice.wait_for()
+        self.assertEqual(await self.page.locator('#fontCurrentName').inner_text(), 'Spleen 5×8')
+        converted = await self.font()
+        self.assertNotEqual(converted[ord('H')], original[ord('H')])
+        self.assertEqual(converted[1], original[1])
+        filename, content = await self.download('#fontCurrentLicense')
+        self.assertEqual(filename, 'spleen.txt')
+        self.assertIn(b'Copyright (c) 2018-2024, Frederic Cambus', content)
+        await self.page.locator('#clearOverlayBtn').click()
+        self.assertFalse(await notice.is_visible())
+        self.assertEqual(await self.font(), original)
 
     async def test_font_browser_keyboard_theme_refresh_and_clear(self):
         original = await self.font()
@@ -1413,7 +1434,7 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_hud_integer_cells_preserve_pixels_boot_and_dragging_across_sizes(self):
         original = await self.font()
-        for dpr in [1, 2]:
+        for dpr in [1, 1.25, 2]:
             context = await self.browser.new_context(viewport={'width':1440,'height':900}, device_scale_factor=dpr)
             page = await context.new_page()
             page.on('pageerror', lambda e: self.errors.append(str(e)))
@@ -1441,9 +1462,11 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
                                 transform:[m.a,m.b,m.c,m.d,m.e,m.f],smooth:ctx.imageSmoothingEnabled};
                             }""")
                             scale = frame['scale']
+                            raster_scale = int(scale*dpr + 0.5)
                             self.assertIn(scale,[1,2,3,4],frame)
-                            self.assertEqual((frame['w'],frame['h']), (360*scale,288*scale))
-                            self.assertEqual((frame['cssW'],frame['cssH']), (frame['w'],frame['h']))
+                            self.assertEqual((frame['w'],frame['h']), (360*raster_scale,288*raster_scale))
+                            self.assertAlmostEqual(frame['cssW']*dpr,frame['w'],delta=0.05)
+                            self.assertAlmostEqual(frame['cssH']*dpr,frame['h'],delta=0.05)
                             self.assertEqual(frame['transform'],[1,0,0,1,0,0])
                             self.assertFalse(frame['smooth'])
                             if mode == 'Hud':
@@ -1467,7 +1490,7 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
                                   checked++;
                                 }
                               }return {checked};
-                            }""", {'glyph':glyph,'col':col,'row':row,'scale':scale})
+                            }""", {'glyph':glyph,'col':col,'row':row,'scale':raster_scale})
                             self.assertNotIn('mismatch',pixels,(dpr,width,video_format,mode,pixels))
                             self.assertGreater(pixels['checked'],0)
                 # Pointer coordinates still map to whole cells after all the resizing.
@@ -1476,17 +1499,70 @@ class BrowserTests(unittest.IsolatedAsyncioTestCase):
                 await self.settle_frames(page)
                 position = await page.evaluate("JSON.parse(localStorage.getItem('osdHudLayout')).rssi")
                 box = await page.locator('#resultHud').bounding_box()
-                scale = int(await page.locator('#resultHud').get_attribute('data-scale'))
-                x,y = box['x']+(position['col']+.5)*12*scale,box['y']+(position['row']+1.5)*18*scale
+                cell_w, cell_h = box['width']/30, box['height']/16
+                x,y = box['x']+(position['col']+.5)*cell_w,box['y']+(position['row']+1.5)*cell_h
                 await page.mouse.move(x,y)
                 await page.mouse.down()
-                await page.mouse.move(x+12*scale,y-18*scale,steps=3)
+                await page.mouse.move(x+cell_w,y-cell_h,steps=3)
                 await page.mouse.up()
                 moved = await page.evaluate("JSON.parse(localStorage.getItem('osdHudLayout')).rssi")
                 self.assertEqual(moved, {'col':position['col']+1,'row':position['row']-1})
                 self.assertEqual(await self.font(page),original,'HUD sizing must not change font data')
             finally:
                 await context.close()
+
+    async def test_4x_viewports_have_uniform_screenshot_pixels_at_fractional_dpr(self):
+        for dpr in [1.1, 4/3, 1.25]:
+            with self.subTest(dpr=dpr):
+                context = await self.browser.new_context(viewport={'width':1441,'height':900}, device_scale_factor=dpr)
+                page = await context.new_page()
+                page.on('pageerror', lambda e: self.errors.append(str(e)))
+                try:
+                    await page.add_init_script("localStorage.setItem('showGrids','0'); localStorage.setItem('osdInspectorZoom','4');")
+                    await self.load_default(page)
+                    checker = await page.evaluate("""async () => {
+                      const {encodeMCM} = await import('/js/mcm.js');
+                      const glyph = Uint8Array.from({length:216}, (_,i) => (i%12+Math.floor(i/12))%2 ? 0 : 2);
+                      return encodeMCM({width:12,height:18,glyphs:Array(256).fill(glyph)});
+                    }""")
+                    await page.locator('#file').set_input_files({'name':'checker.mcm','mimeType':'text/plain','buffer':checker.encode()})
+                    await page.wait_for_function("document.querySelector('#loadStatus').textContent.includes('Loaded: checker.mcm')")
+                    await self.set_zoom('sheet',4,page)
+                    await self.settle_frames(page)
+                    png = base64.b64encode(await page.screenshot(scale='device')).decode()
+                    measured = await page.evaluate("""async png => {
+                      const image = new Image(); image.src = 'data:image/png;base64,' + png; await image.decode();
+                      const screenshot = document.createElement('canvas');
+                      screenshot.width = image.naturalWidth; screenshot.height = image.naturalHeight;
+                      const ctx = screenshot.getContext('2d'); ctx.drawImage(image,0,0);
+                      const step = Math.round(4 * devicePixelRatio);
+                      const runs = (x,y,w,h) => {
+                        const pixels = ctx.getImageData(x,y,w,h).data;
+                        const lengths = [];
+                        let previous;
+                        for (let i=0;i<pixels.length;i+=4) {
+                          const color = pixels.slice(i,i+3).join(',');
+                          if (previous === color) lengths[lengths.length-1]++;
+                          else lengths.push(1);
+                          previous = color;
+                        }
+                        return lengths.slice(1,-1);
+                      };
+                      return ['resultGrid','resultZoom'].map(id => {
+                        const c = document.getElementById(id), rect = c.getBoundingClientRect();
+                        const x = Math.round(rect.left * devicePixelRatio), y = Math.round(rect.top * devicePixelRatio);
+                        return {id, zoom:c.dataset.scale, step,
+                          across:runs(x+step+1,y+step+1,10*step-2,1),
+                          down:runs(x+step+1,y+step+1,1,16*step-2)};
+                      });
+                    }""", png)
+                    for view in measured:
+                        self.assertEqual(view['zoom'], '4', view)
+                        for axis in ['across','down']:
+                            self.assertGreaterEqual(len(view[axis]), 8, view)
+                            self.assertEqual(set(view[axis]), {view['step']}, view)
+                finally:
+                    await context.close()
 
     async def test_sheet_reflows_at_integer_zoom_and_png_exports_stay_standard(self):
         original = await self.font()

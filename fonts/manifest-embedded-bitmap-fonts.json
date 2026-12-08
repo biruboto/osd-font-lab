@@ -1,0 +1,898 @@
+[
+  {
+    "id": "creep-creep",
+    "file": "creep-creep.json",
+    "name": "Creep 7×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "creep.txt"
+  },
+  {
+    "id": "dina-dina_r400-6",
+    "file": "dina-dina_r400-6.json",
+    "name": "Dina 6×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r400-8",
+    "file": "dina-dina_r400-8.json",
+    "name": "Dina 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r400-9",
+    "file": "dina-dina_r400-9.json",
+    "name": "Dina 7×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r400-10",
+    "file": "dina-dina_r400-10.json",
+    "name": "Dina 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r700-8",
+    "file": "dina-dina_r700-8.json",
+    "name": "Dina Bold 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r700-9",
+    "file": "dina-dina_r700-9.json",
+    "name": "Dina Bold 7×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_r700-10",
+    "file": "dina-dina_r700-10.json",
+    "name": "Dina Bold 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i700-8",
+    "file": "dina-dina_i700-8.json",
+    "name": "Dina Bold Italic 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i700-9",
+    "file": "dina-dina_i700-9.json",
+    "name": "Dina Bold Italic 7×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i700-10",
+    "file": "dina-dina_i700-10.json",
+    "name": "Dina Bold Italic 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i400-8",
+    "file": "dina-dina_i400-8.json",
+    "name": "Dina Italic 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i400-9",
+    "file": "dina-dina_i400-9.json",
+    "name": "Dina Italic 7×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dina-dina_i400-10",
+    "file": "dina-dina_i400-10.json",
+    "name": "Dina Italic 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dina.txt"
+  },
+  {
+    "id": "dylex-6x10",
+    "file": "dylex-6x10.json",
+    "name": "Dylex 6×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-7x13",
+    "file": "dylex-7x13.json",
+    "name": "Dylex 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-6x10b",
+    "file": "dylex-6x10b.json",
+    "name": "Dylex Bold 6×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-7x13b",
+    "file": "dylex-7x13b.json",
+    "name": "Dylex Bold 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-6x10bo",
+    "file": "dylex-6x10bo.json",
+    "name": "Dylex Bold Italic 6×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-7x13bo",
+    "file": "dylex-7x13bo.json",
+    "name": "Dylex Bold Italic 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-6x10o",
+    "file": "dylex-6x10o.json",
+    "name": "Dylex Italic 6×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "dylex-7x13o",
+    "file": "dylex-7x13o.json",
+    "name": "Dylex Italic 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "dylex.txt"
+  },
+  {
+    "id": "envypn-envypn7x13",
+    "file": "envypn-envypn7x13.json",
+    "name": "Envypn 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "envypn.txt"
+  },
+  {
+    "id": "envypn-envypn7x15",
+    "file": "envypn-envypn7x15.json",
+    "name": "Envypn 7×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "envypn.txt"
+  },
+  {
+    "id": "gohufont-gohufont-11",
+    "file": "gohufont-gohufont-11.json",
+    "name": "Gohufont 6×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "gohufont.txt"
+  },
+  {
+    "id": "gohufont-gohufont-14",
+    "file": "gohufont-gohufont-14.json",
+    "name": "Gohufont 8×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "gohufont.txt"
+  },
+  {
+    "id": "gohufont-gohufont-11b",
+    "file": "gohufont-gohufont-11b.json",
+    "name": "Gohufont Bold 6×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "gohufont.txt"
+  },
+  {
+    "id": "gohufont-gohufont-14b",
+    "file": "gohufont-gohufont-14b.json",
+    "name": "Gohufont Bold 8×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "gohufont.txt"
+  },
+  {
+    "id": "phallus-lemon",
+    "file": "phallus-lemon.json",
+    "name": "Lemon 5×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "phallus.txt"
+  },
+  {
+    "id": "phallus-lemon-j",
+    "file": "phallus-lemon-j.json",
+    "name": "Lemon Unicode 5×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "phallus.txt"
+  },
+  {
+    "id": "mplus-mplus_f10r",
+    "file": "mplus-mplus_f10r.json",
+    "name": "M+ Fixed 6×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_f10b",
+    "file": "mplus-mplus_f10b.json",
+    "name": "M+ Fixed Bold 6×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_f12r",
+    "file": "mplus-mplus_f12r.json",
+    "name": "M+ Fixed Semicondensed 6×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_f12b",
+    "file": "mplus-mplus_f12b.json",
+    "name": "M+ Fixed Semicondensed Bold 6×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_h10r",
+    "file": "mplus-mplus_h10r.json",
+    "name": "M+ Helvetica 10 9×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_h10b",
+    "file": "mplus-mplus_h10b.json",
+    "name": "M+ Helvetica 10 Bold 9×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_h12r",
+    "file": "mplus-mplus_h12r.json",
+    "name": "M+ Helvetica 12 10×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_h12b",
+    "file": "mplus-mplus_h12b.json",
+    "name": "M+ Helvetica 12 Bold 11×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_q06r",
+    "file": "mplus-mplus_q06r.json",
+    "name": "M+ Qube 7×10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_s10r",
+    "file": "mplus-mplus_s10r.json",
+    "name": "M+ System 7×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "mplus-mplus_s10b",
+    "file": "mplus-mplus_s10b.json",
+    "name": "M+ System Bold 8×11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "mplus.txt"
+  },
+  {
+    "id": "orp-orp-medium",
+    "file": "orp-orp-medium.json",
+    "name": "Orp 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "orp.txt"
+  },
+  {
+    "id": "orp-orp-bold",
+    "file": "orp-orp-bold.json",
+    "name": "Orp Bold 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "orp.txt"
+  },
+  {
+    "id": "orp-orp-book",
+    "file": "orp-orp-book.json",
+    "name": "Orp Book 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "orp.txt"
+  },
+  {
+    "id": "orp-orp-italic",
+    "file": "orp-orp-italic.json",
+    "name": "Orp Italic 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "orp.txt"
+  },
+  {
+    "id": "progsole-progsole-10",
+    "file": "progsole-progsole-10.json",
+    "name": "Progsole 6×9",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "progsole.txt"
+  },
+  {
+    "id": "spleen-spleen-5x8",
+    "file": "spleen-spleen-5x8.json",
+    "name": "Spleen 5×8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "spleen.txt"
+  },
+  {
+    "id": "spleen-spleen-6x12",
+    "file": "spleen-spleen-6x12.json",
+    "name": "Spleen 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "spleen.txt"
+  },
+  {
+    "id": "spleen-spleen-8x16",
+    "file": "spleen-spleen-8x16.json",
+    "name": "Spleen 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "spleen.txt"
+  },
+  {
+    "id": "tamzen-tamzen10x20r",
+    "file": "tamzen-tamzen10x20r.json",
+    "name": "Tamzen 10×20",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen5x9r",
+    "file": "tamzen-tamzen5x9r.json",
+    "name": "Tamzen 5×9",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen6x12r",
+    "file": "tamzen-tamzen6x12r.json",
+    "name": "Tamzen 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen7x13r",
+    "file": "tamzen-tamzen7x13r.json",
+    "name": "Tamzen 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen7x14r",
+    "file": "tamzen-tamzen7x14r.json",
+    "name": "Tamzen 7×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen8x15r",
+    "file": "tamzen-tamzen8x15r.json",
+    "name": "Tamzen 8×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen8x16r",
+    "file": "tamzen-tamzen8x16r.json",
+    "name": "Tamzen 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen10x20b",
+    "file": "tamzen-tamzen10x20b.json",
+    "name": "Tamzen Bold 10×20",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen5x9b",
+    "file": "tamzen-tamzen5x9b.json",
+    "name": "Tamzen Bold 5×9",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen6x12b",
+    "file": "tamzen-tamzen6x12b.json",
+    "name": "Tamzen Bold 6×12",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen7x13b",
+    "file": "tamzen-tamzen7x13b.json",
+    "name": "Tamzen Bold 7×13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen7x14b",
+    "file": "tamzen-tamzen7x14b.json",
+    "name": "Tamzen Bold 7×14",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen8x15b",
+    "file": "tamzen-tamzen8x15b.json",
+    "name": "Tamzen Bold 8×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "tamzen-tamzen8x16b",
+    "file": "tamzen-tamzen8x16b.json",
+    "name": "Tamzen Bold 8×16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "tamzen.txt"
+  },
+  {
+    "id": "phallus-uushi",
+    "file": "phallus-uushi.json",
+    "name": "Uushi 10×15",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "phallus.txt"
+  }
+]

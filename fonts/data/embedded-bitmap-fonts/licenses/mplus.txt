@@ -1,0 +1,24 @@
+M+ Bitmap in OSD Font Lab
+
+License source
+https://github.com/Tecate/bitmap-fonts/blob/5c101c91bf2ed0039aad02f9bf76ddb2018b1f21/archives/mplus_bitmap_fonts-2.2.4.tar.gz
+
+Reviewed BDF collection
+https://github.com/ecklf/embedded-bitmap-fonts/tree/28dd117914b64345abfbe7dff7ce96150bfed593/fonts/bitmap/mplus
+
+OSD Font Lab extracted the supported Latin glyphs, removed blank padding,
+and repositioned the original pixels in 12 x 18 OSD cells.
+
+-
+M+ BITMAP FONTS            Copyright 2002-2005  COZ <coz@users.sourceforge.jp>
+-
+
+LICENSE
+
+
+
+
+These fonts are free softwares.
+Unlimited permission is granted to use, copy, and distribute it, with
+or without modification, either commercially and noncommercially.
+THESE FONTS ARE PROVIDED "AS IS" WITHOUT WARRANTY.

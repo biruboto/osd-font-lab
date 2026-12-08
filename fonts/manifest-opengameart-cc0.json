@@ -1,0 +1,674 @@
+[
+  {
+    "id": "akdpixel",
+    "file": "akdpixel.json",
+    "name": "AKDPixel",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 87,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "attomic",
+    "file": "attomic.json",
+    "name": "Attomic",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "biosfontii",
+    "file": "biosfontii.json",
+    "name": "BIOSfontII",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "blockypixel",
+    "file": "blockypixel.json",
+    "name": "Blocky Pixel",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "blockypixelb",
+    "file": "blockypixelb.json",
+    "name": "Blocky Pixel Bold",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "c64esque",
+    "file": "c64esque.json",
+    "name": "c64esque",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "cannedpixels",
+    "file": "cannedpixels.json",
+    "name": "Canned Pixels",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "chibimono",
+    "file": "chibimono.json",
+    "name": "Chibi Mono",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "fude",
+    "file": "fude.json",
+    "name": "fude",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "impactfulbits",
+    "file": "impactfulbits.json",
+    "name": "Impactful Bits",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "khonjin",
+    "file": "khonjin.json",
+    "name": "Khonjin",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 88,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "micropixel",
+    "file": "micropixel.json",
+    "name": "Micro Pixel",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "myhandwriting",
+    "file": "myhandwriting.json",
+    "name": "MyHandwriting",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "nanobits",
+    "file": "nanobits.json",
+    "name": "Nano Bits",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "nanoplus",
+    "file": "nanoplus.json",
+    "name": "Nano Plus",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "nanosquare",
+    "file": "nanosquare.json",
+    "name": "Nano Square",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "nanosquareo",
+    "file": "nanosquareo.json",
+    "name": "Nano Square Outline",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "narrowpixel",
+    "file": "narrowpixel.json",
+    "name": "Narrow Pixel",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-chunky-sans-6",
+    "file": "not-jam-chunky-sans-6.json",
+    "name": "Not Jam Chunky Sans 6",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "notjamchunky8",
+    "file": "notjamchunky8.json",
+    "name": "Not Jam Chunky Sans 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "notjamchunkysansoriginal",
+    "file": "notjamchunkysansoriginal.json",
+    "name": "Not Jam Chunky Sans Original",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-casual-10",
+    "file": "not-jam-mono-casual-10.json",
+    "name": "Not Jam Mono Casual 10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-casual-13",
+    "file": "not-jam-mono-casual-13.json",
+    "name": "Not Jam Mono Casual 13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-clean-8",
+    "file": "not-jam-mono-clean-8.json",
+    "name": "Not Jam Mono Clean 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-clean-11",
+    "file": "not-jam-mono-clean-11.json",
+    "name": "Not Jam Mono Clean 11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-clean-13",
+    "file": "not-jam-mono-clean-13.json",
+    "name": "Not Jam Mono Clean 13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-clean-16",
+    "file": "not-jam-mono-clean-16.json",
+    "name": "Not Jam Mono Clean 16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-clean-alt-y-13",
+    "file": "not-jam-mono-clean-alt-y-13.json",
+    "name": "Not Jam Mono Clean Alt Y 13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-crooked-8",
+    "file": "not-jam-mono-crooked-8.json",
+    "name": "Not Jam Mono Crooked 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-manuscript-8",
+    "file": "not-jam-mono-manuscript-8.json",
+    "name": "Not Jam Mono Manuscript 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-manuscript-11",
+    "file": "not-jam-mono-manuscript-11.json",
+    "name": "Not Jam Mono Manuscript 11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-old-peculiar-8",
+    "file": "not-jam-mono-old-peculiar-8.json",
+    "name": "Not Jam Mono Old Peculiar 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-old-peculiar-11",
+    "file": "not-jam-mono-old-peculiar-11.json",
+    "name": "Not Jam Mono Old Peculiar 11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-prophet-8",
+    "file": "not-jam-mono-prophet-8.json",
+    "name": "Not Jam Mono Prophet 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-mono-prophet-11",
+    "file": "not-jam-mono-prophet-11.json",
+    "name": "Not Jam Mono Prophet 11",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-novel-13",
+    "file": "not-jam-novel-13.json",
+    "name": "Not Jam Novel 13",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "notjamscimono10",
+    "file": "notjamscimono10.json",
+    "name": "Not Jam Sci Mono 10",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "not-jam-ui-condensed-16",
+    "file": "not-jam-ui-condensed-16.json",
+    "name": "Not Jam UI Condensed 16",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "pixelsans",
+    "file": "pixelsans.json",
+    "name": "Pixel Sans",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "prevoard",
+    "file": "prevoard.json",
+    "name": "prevoard",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 65,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "questsquare",
+    "file": "questsquare.json",
+    "name": "Quest Square",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "retrosans",
+    "file": "retrosans.json",
+    "name": "Retro Sans",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "royaltymono",
+    "file": "royaltymono.json",
+    "name": "Royalty Mono",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "runemono",
+    "file": "runemono.json",
+    "name": "Rune Mono",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "scrollpixel",
+    "file": "scrollpixel.json",
+    "name": "Scroll Pixel",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "superwide",
+    "file": "superwide.json",
+    "name": "Superwide",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "thickpixels",
+    "file": "thickpixels.json",
+    "name": "ThickPixels",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  },
+  {
+    "id": "undead-pixel-8",
+    "file": "undead-pixel-8.json",
+    "name": "Undead Pixel 8",
+    "cell": [
+      12,
+      18
+    ],
+    "glyphCount": 89,
+    "hasUpper": true,
+    "hasLower": true,
+    "hasDigits": true,
+    "licenseFile": "cc0.txt"
+  }
+]

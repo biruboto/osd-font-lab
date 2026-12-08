@@ -1,0 +1,62 @@
+{
+  "nimble": {
+    "url": "https://nimblebeastscollective.itch.io/nb-pixel-font-bundle-2",
+    "fonts": {
+      "AKDPixel.ttf": "AndersKjaerDamgaard",
+      "BIOSfontII.ttf": "DualBIOS",
+      "c64esque.ttf": "andraaspar",
+      "ClassicShit.ttf": "Max",
+      "daryloo.ttf": "nissamale",
+      "DisrespectfulTeenager.ttf": "JayWright",
+      "fude.ttf": "kamei",
+      "GTA2PSX.ttf": null,
+      "Khonjin.ttf": "Nova",
+      "LessRoundBox.ttf": "frizznickrz",
+      "LowIndustrial.ttf": "Foxel",
+      "MyHandwriting.ttf": "Vanta",
+      "NameHereCondensed.ttf": "AlphaNumericLlama",
+      "PixelNewspaperIII.ttf": "theonewhoboondoggles",
+      "PixNull.ttf": "NullOffset",
+      "prevoard.ttf": "maorda",
+      "scribble1.ttf": "adam",
+      "SuperTechnology.ttf": "AlpineStorm",
+      "ThickPixels.ttf": "PetterBergmar",
+      "TWEENIESDODDLEBINES.ttf": "Gameboy"
+    }
+  },
+  "notJam": {
+    "url": "https://not-jam.itch.io/not-jam-font-pack",
+    "licenseSample": "NotJamFontPack/NotJamChunkySans6/Licence.txt",
+    "licenseSha256": "5fa996cde3fdf80d5c78a26feb8197640446e390e3bf4f9ffe982b61761ef133",
+    "names": {
+      "NotJamBlkltr13.ttf": "Not Jam Blackletter 13",
+      "NotJamBlkltr16.ttf": "Not Jam Blackletter 16",
+      "NotJamChunky8.ttf": "Not Jam Chunky Sans 8",
+      "NotJamChunky11.ttf": "Not Jam Chunky Sans 11",
+      "NotJamChunkySansOriginal.ttf": "Not Jam Chunky Sans Original",
+      "NotJamFaithless9.ttf": "Not Jam Faithless 9",
+      "NotJamOldStyle11.ttf": "Not Jam Old Style 11",
+      "NotJamOldStyle14.ttf": "Not Jam Old Style 14",
+      "NotJamSciMono10.ttf": "Not Jam Sci Mono 10",
+      "NotJamSciMono13.ttf": "Not Jam Sci Mono 13",
+      "NotJamScrawl9.ttf": "Not Jam Scrawl 9",
+      "NotJamScrawl12.ttf": "Not Jam Scrawl 12",
+      "NotJamSerif11.ttf": "Not Jam Serif 11",
+      "NotJamSlab14.ttf": "Not Jam Slab Serif 14",
+      "NotJamSlabSerif11.ttf": "Not Jam Slab Serif 11",
+      "NotJamToolkit15.ttf": "Not Jam Toolkit 15"
+    }
+  },
+  "spicy": {
+    "url": "https://spicygame.itch.io/fonts"
+  },
+  "outlineOnly": {
+    "NanoSquareO.ttf": {
+      "sha256": "0b87cc7c06c3f9de14d61bd1e6a81becb003c79ff40b08b57c2391cfb007af31"
+    },
+    "ThickPixels.ttf": {
+      "sha256": "466fb4bf6938b32d0cc52230e3ea328d48769bbec6c20f08ea52a16c3c0cb23e",
+      "shadowDepth": 1
+    }
+  }
+}

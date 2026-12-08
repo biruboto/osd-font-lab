@@ -26,6 +26,7 @@ export function createFontBrowser({ root, libraries, initialLibraryId = '', onBr
   const empty = root.querySelector('.font-browser-empty');
   const currentName = root.querySelector('#fontCurrentName');
   const currentLibrary = root.querySelector('#fontCurrentLibrary');
+  const currentLicense = root.querySelector('#fontCurrentLicense');
   const clear = root.querySelector('#clearOverlayBtn');
   let entries = [];
   let results = [];
@@ -190,6 +191,15 @@ export function createFontBrowser({ root, libraries, initialLibraryId = '', onBr
       applied = selection;
       currentName.textContent = selection?.name || 'Original lettering';
       currentLibrary.textContent = selection?.libraryLabel || 'Choose a replacement below';
+      const licenseDir = libraries.find((lib) => lib.id === selection?.libraryId)?.licenseDir;
+      const licenseFile = selection?.licenseFile;
+      if (licenseDir && licenseFile) {
+        currentLicense.href = `${licenseDir}/${encodeURIComponent(licenseFile)}`;
+        currentLicense.hidden = false;
+      } else {
+        currentLicense.removeAttribute('href');
+        currentLicense.hidden = true;
+      }
       clear.disabled = !selection;
       render();
     },

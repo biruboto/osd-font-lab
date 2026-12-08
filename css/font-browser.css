@@ -21,7 +21,8 @@
   text-transform: uppercase;
 }
 #fontCurrentName{ color: var(--text-0); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-#fontCurrentLibrary{ color: var(--text-muted); font-size: 11px; overflow-wrap: anywhere; }
+.font-browser-current-meta{ color: var(--text-muted); font-size: 11px; overflow-wrap: anywhere; }
+#fontCurrentLicense{ color: var(--accent-0); margin-inline-start: 0.5em; }
 .font-browser-clear{ min-height: var(--control-compact-h); padding: 4px 9px; font-size: 11px; flex: 0 0 auto; }
 .font-browser-filters{ display: grid; gap: 7px; min-width: 0; }
 .font-browser-library{ display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; color: var(--text-1); font-size: 12px; }

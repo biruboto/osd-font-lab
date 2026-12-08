@@ -1,0 +1,460 @@
+{
+  "AKDPixel.ttf": {
+    "imported": "akdpixel.json",
+    "nativeEm": 16
+  },
+  "Attomic.ttf": {
+    "imported": "attomic.json",
+    "nativeEm": 14
+  },
+  "BIOSfontII.ttf": {
+    "imported": "biosfontii.json",
+    "nativeEm": 16
+  },
+  "BlockyPixel.ttf": {
+    "imported": "blockypixel.json",
+    "nativeEm": 12
+  },
+  "BlockyPixelB.ttf": {
+    "imported": "blockypixelb.json",
+    "nativeEm": 12
+  },
+  "CannedPixels.ttf": {
+    "imported": "cannedpixels.json",
+    "nativeEm": 10
+  },
+  "ChibiMono.ttf": {
+    "imported": "chibimono.json",
+    "nativeEm": 11
+  },
+  "ClassicShit.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "9AHJKMNRVWXjmqw",
+    "nativeEm": 16
+  },
+  "DisrespectfulTeenager.ttf": {
+    "omitted": "missing uppercase or digits",
+    "characters": "0123456789",
+    "nativeEm": 16
+  },
+  "GTA2PSX.ttf": {
+    "omitted": "CC0 provenance pending"
+  },
+  "ImpactfulBits.ttf": {
+    "imported": "impactfulbits.json",
+    "nativeEm": 13
+  },
+  "Khonjin.ttf": {
+    "imported": "khonjin.json",
+    "nativeEm": 16
+  },
+  "LessRoundBox.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "MW",
+    "nativeEm": 16
+  },
+  "LowIndustrial.ttf": {
+    "omitted": "missing uppercase or digits",
+    "characters": "123456789",
+    "nativeEm": 16
+  },
+  "MicroPixel.ttf": {
+    "imported": "micropixel.json",
+    "nativeEm": 9
+  },
+  "MyHandwriting.ttf": {
+    "imported": "myhandwriting.json",
+    "nativeEm": 16
+  },
+  "NameHereCondensed.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "%@",
+    "nativeEm": 16
+  },
+  "NanoBits.ttf": {
+    "imported": "nanobits.json",
+    "nativeEm": 10
+  },
+  "NanoPlus.ttf": {
+    "imported": "nanoplus.json",
+    "nativeEm": 13
+  },
+  "NanoSquare.ttf": {
+    "imported": "nanosquare.json",
+    "nativeEm": 9
+  },
+  "NanoSquareO.ttf": {
+    "imported": "nanosquareo.json",
+    "nativeEm": 11,
+    "outlineRemoved": true
+  },
+  "NarrowPixel.ttf": {
+    "imported": "narrowpixel.json",
+    "nativeEm": 15
+  },
+  "NotJamFontPack/BoreBlasters16/Bore Blasters 16.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+-/0123456789=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/BoreBlasters16/Bore Blasters 21.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+-/0123456789=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 21
+  },
+  "NotJamFontPack/BoreBlasters16/Bore Blasters All Caps 16.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+-/0123456789=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/BoreBlasters16/Bore Blasters All Caps 21.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+-/0123456789=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 21
+  },
+  "NotJamFontPack/NotJamAtomic20/Not Jam Atomic 20.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&(),023456789;?@ABCDGHJKMNOPQRSTUVWXYZ[]_abdghjmopquvwxyz",
+    "nativeEm": 20
+  },
+  "NotJamFontPack/NotJamAtomic20/Not Jam Atomic 24.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&(),023456789;?@ABCDGHJKMNOPQRSTUVWXYZ[]_abdghjmopquvwxyz",
+    "nativeEm": 24
+  },
+  "NotJamFontPack/NotJamBlackletter13/NotJamBlkltr13.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@ABDFGHJKLMNOPQRTUWXYmw",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamBlackletter13/NotJamBlkltr16.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@ABDFGHJKLMNOPQRTUWXYmw",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/NotJamChunkySans6/Not Jam Chunky Sans 6.ttf": {
+    "imported": "not-jam-chunky-sans-6.json",
+    "nativeEm": 6
+  },
+  "NotJamFontPack/NotJamChunkySans6/Not Jam Chunky Sans 9.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamChunkySans6/Not Jam Chunky Sans 6.ttf",
+    "nativeEm": 9
+  },
+  "NotJamFontPack/NotJamChunkySans6/NotJamChunkySansOriginal.ttf": {
+    "imported": "notjamchunkysansoriginal.json",
+    "nativeEm": 6
+  },
+  "NotJamFontPack/NotJamChunkySans8/NotJamChunky11.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamChunkySans8/NotJamChunky8.ttf",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamChunkySans8/NotJamChunky8.ttf": {
+    "imported": "notjamchunky8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamFaithless9/NotJamFaithless9.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#",
+    "nativeEm": 9
+  },
+  "NotJamFontPack/NotJamGiantUI22/Not Jam Giant UI 22.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+,-/0123456789<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 22
+  },
+  "NotJamFontPack/NotJamGiantUI22/Not Jam Giant UI 28.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+,-/0123456789<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz",
+    "nativeEm": 28
+  },
+  "NotJamFontPack/NotJamGlasgow13/Not Jam Glasgow 13.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@Wmw",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamGlasgow13/Not Jam Glasgow 16.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@Wmw",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/NotJamLaika11/Not Jam Laika 11.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@mw",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamLaika11/Not Jam Laika 14.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@mw",
+    "nativeEm": 14
+  },
+  "NotJamFontPack/NotJamMonoCasual10/Not Jam Mono Casual 10.ttf": {
+    "imported": "not-jam-mono-casual-10.json",
+    "nativeEm": 10
+  },
+  "NotJamFontPack/NotJamMonoCasual10/Not Jam Mono Casual 13.ttf": {
+    "imported": "not-jam-mono-casual-13.json",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamMonoClean13/Not Jam Mono Clean 13.ttf": {
+    "imported": "not-jam-mono-clean-13.json",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamMonoClean13/Not Jam Mono Clean 16.ttf": {
+    "imported": "not-jam-mono-clean-16.json",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/NotJamMonoClean13/Not Jam Mono Clean Alt Y 13.ttf": {
+    "imported": "not-jam-mono-clean-alt-y-13.json",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamMonoClean8/Not Jam Mono Clean 11.ttf": {
+    "imported": "not-jam-mono-clean-11.json",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamMonoClean8/Not Jam Mono Clean 8.ttf": {
+    "imported": "not-jam-mono-clean-8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamMonoCrooked8/Not Jam Mono Crooked 11.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamMonoCrooked8/Not Jam Mono Crooked 8.ttf",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamMonoCrooked8/Not Jam Mono Crooked 8.ttf": {
+    "imported": "not-jam-mono-crooked-8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamMonoManuscript8/Not Jam Mono Manuscript 11.ttf": {
+    "imported": "not-jam-mono-manuscript-11.json",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamMonoManuscript8/Not Jam Mono Manuscript 8.ttf": {
+    "imported": "not-jam-mono-manuscript-8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamMonoOldPeculiar8/Not Jam Mono Old Peculiar 11.ttf": {
+    "imported": "not-jam-mono-old-peculiar-11.json",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamMonoOldPeculiar8/Not Jam Mono Old Peculiar 8.ttf": {
+    "imported": "not-jam-mono-old-peculiar-8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamMonoProphet8/Not Jam Mono Prophet 11.ttf": {
+    "imported": "not-jam-mono-prophet-11.json",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamMonoProphet8/Not Jam Mono Prophet 8.ttf": {
+    "imported": "not-jam-mono-prophet-8.json",
+    "nativeEm": 8
+  },
+  "NotJamFontPack/NotJamNovel13/Not Jam Novel 13.ttf": {
+    "imported": "not-jam-novel-13.json",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamNovel13/Not Jam Novel 16.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamNovel13/Not Jam Novel 13.ttf",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/NotJamOldStyle11/NotJamOldStyle11.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@MVWmw",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamOldStyle11/NotJamOldStyle14.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#@MVWmw",
+    "nativeEm": 14
+  },
+  "NotJamFontPack/NotJamPlay19/Not Jam Play 19.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+,-023456789;=?@ABCDGHJKMNOPQRSTUVWXYZ[]^_abcdeghikmnopqrsuvwy",
+    "nativeEm": 19
+  },
+  "NotJamFontPack/NotJamPlay19/Not Jam Play 23.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()+,-023456789;=?@ABCDGHJKMNOPQRSTUVWXYZ[]^_abcdeghikmnopqrsuvwy",
+    "nativeEm": 23
+  },
+  "NotJamFontPack/NotJamSciMono10/NotJamSciMono10.ttf": {
+    "imported": "notjamscimono10.json",
+    "nativeEm": 10
+  },
+  "NotJamFontPack/NotJamSciMono10/NotJamSciMono13.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamSciMono10/NotJamSciMono10.ttf",
+    "nativeEm": 13
+  },
+  "NotJamFontPack/NotJamScrawl9/NotJamScrawl12.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#",
+    "nativeEm": 12
+  },
+  "NotJamFontPack/NotJamScrawl9/NotJamScrawl9.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#",
+    "nativeEm": 9
+  },
+  "NotJamFontPack/NotJamSerif11/NotJamSerif11.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%MW",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamSerif12/Not Jam Serif 12.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "MWmw",
+    "nativeEm": 12
+  },
+  "NotJamFontPack/NotJamSerif12/Not Jam Serif 15.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "MWmw",
+    "nativeEm": 15
+  },
+  "NotJamFontPack/NotJamSignature17/Not Jam Signature 17.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "!\"#%&'()*/2@BEFHKLMNOPQRTUVWXYZ\\_vw",
+    "nativeEm": 17
+  },
+  "NotJamFontPack/NotJamSignature17/Not Jam Signature 21.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#()2@BEFGHJKLMNOPQRTUVWXYZ[]_fgpqy",
+    "nativeEm": 21
+  },
+  "NotJamFontPack/NotJamSlabSerif11/NotJamSlab14.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#MWmw",
+    "nativeEm": 14
+  },
+  "NotJamFontPack/NotJamSlabSerif11/NotJamSlabSerif11.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#MWmw",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/NotJamThirdDimension15/Not Jam Third Dimension 15.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "\"#%&()-=@DKMNOTUVWXYZ[]_abdgjmpquvwxy",
+    "nativeEm": 15
+  },
+  "NotJamFontPack/NotJamThirdDimension15/Not Jam Third Dimension 19.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "\"#%&()-=@DKMNOTUVWXYZ[]_abdgjmpquvwxy",
+    "nativeEm": 19
+  },
+  "NotJamFontPack/NotJamToolkit15/Not Jam Toolkit 19.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()457@AHIKMNOQSTUVWXYZ[]_gjmpqvwy",
+    "nativeEm": 19
+  },
+  "NotJamFontPack/NotJamToolkit15/NotJamToolkit15.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#%&()457@AHIKMNOQSTUVWXYZ[]_gjmpqvwy",
+    "nativeEm": 15
+  },
+  "NotJamFontPack/NotJamUI12/Not Jam UI 12.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@MWmw",
+    "nativeEm": 12
+  },
+  "NotJamFontPack/NotJamUI12/Not Jam UI 15.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@MWmw",
+    "nativeEm": 15
+  },
+  "NotJamFontPack/NotJamUICondensed16/Not Jam UI Condensed 16.ttf": {
+    "imported": "not-jam-ui-condensed-16.json",
+    "nativeEm": 16
+  },
+  "NotJamFontPack/NotJamUICondensed16/Not Jam UI Condensed 19.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/NotJamUICondensed16/Not Jam UI Condensed 16.ttf",
+    "nativeEm": 19
+  },
+  "NotJamFontPack/UndeadPixelLight8/Undead Pixel 11.ttf": {
+    "omitted": "identical OSD glyphs",
+    "sameAs": "NotJamFontPack/UndeadPixelLight8/Undead Pixel 8.ttf",
+    "nativeEm": 11
+  },
+  "NotJamFontPack/UndeadPixelLight8/Undead Pixel 8.ttf": {
+    "imported": "undead-pixel-8.json",
+    "nativeEm": 8
+  },
+  "PixNull.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "gjpqy",
+    "nativeEm": 16
+  },
+  "PixelNewspaperIII.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "#ABCGHJMNOQRUVWX[]_gjmpqy",
+    "nativeEm": 16
+  },
+  "PixelSans.ttf": {
+    "imported": "pixelsans.json",
+    "nativeEm": 11
+  },
+  "QuestSquare.ttf": {
+    "imported": "questsquare.json",
+    "nativeEm": 15
+  },
+  "RetroSans.ttf": {
+    "imported": "retrosans.json",
+    "nativeEm": 17
+  },
+  "RoyaltyMono.ttf": {
+    "imported": "royaltymono.json",
+    "nativeEm": 14
+  },
+  "RuneMono.ttf": {
+    "imported": "runemono.json",
+    "nativeEm": 12
+  },
+  "ScrollPixel.ttf": {
+    "imported": "scrollpixel.json",
+    "nativeEm": 11
+  },
+  "SuperTechnology.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@MWmw",
+    "nativeEm": 16
+  },
+  "Superwide.ttf": {
+    "imported": "superwide.json",
+    "nativeEm": 10
+  },
+  "TWEENIESDODDLEBINES.ttf": {
+    "omitted": "missing uppercase or digits",
+    "characters": "UXYZ0123456789",
+    "nativeEm": 16
+  },
+  "ThickPixels.ttf": {
+    "imported": "thickpixels.json",
+    "nativeEm": 16,
+    "outlineRemoved": true,
+    "shadowRemoved": true
+  },
+  "c64esque.ttf": {
+    "imported": "c64esque.json",
+    "nativeEm": 16
+  },
+  "daryloo.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "@MOQWX",
+    "nativeEm": 16
+  },
+  "fude.ttf": {
+    "imported": "fude.json",
+    "nativeEm": 16
+  },
+  "prevoard.ttf": {
+    "imported": "prevoard.json",
+    "nativeEm": 16
+  },
+  "scribble1.ttf": {
+    "omitted": "outline exceeds the cell",
+    "characters": "A",
+    "nativeEm": 16
+  }
+}
